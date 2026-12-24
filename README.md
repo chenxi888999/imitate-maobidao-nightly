@@ -6,7 +6,7 @@
 
 WorkBuddy 技能市场页：https://www.workbuddy.cn/share/asset?shareCode=kuV5cWqCGLRIlhGgXasRC7&sig=7brac3CnC7jDUn_6
 
-![icon](icon.png)
+![icon](https://openplatform-cdn.codebuddy.cn/open/static/images/1786973212056_10qf4g.png)
 
 ## 安装
 
@@ -31,7 +31,7 @@ git clone <本仓库地址> ~/.workbuddy/skills/imitate-maobidao-nightly
 | `scripts/append_archive.py` | CRLF 感知插入推荐跟踪档案 |
 | `scripts/style_check.py` | 成稿文风自动检查 |
 | `templates/` | 配置、夜报、数据留档、跟踪行四套模板 |
-| `icon.png` | 512×512 技能图标 |
+| 图标见上方外链 | WorkBuddy 市场官方 512×512 技能图标 |
 
 ## 快速开始
 
